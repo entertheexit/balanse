@@ -7,4 +7,5 @@
 .env
 .env.*
 /.pnpm-store/
-/banks/
+/templates/*
+!/templates/example/

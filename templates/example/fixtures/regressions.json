@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "templateId": "th.example.savings.v1",
+      "extracted": {
+        "pageCount": 1,
+        "text": "EXAMPLE LEDGER SAMPLE STATEMENT\n01/01/2026 Sample deposit 42.00",
+        "items": [
+          {
+            "pageNumber": 1,
+            "text": "01/01/2026",
+            "x": 21,
+            "y": 442.5,
+            "width": 20,
+            "height": 10
+          },
+          {
+            "pageNumber": 1,
+            "text": "Sample deposit",
+            "x": 131,
+            "y": 442.5,
+            "width": 20,
+            "height": 10
+          },
+          {
+            "pageNumber": 1,
+            "text": "42.00",
+            "x": 426,
+            "y": 442.5,
+            "width": 20,
+            "height": 10
+          }
+        ]
+      },
+      "expected": [
+        {
+          "amountMinor": 4200,
+          "transactionDateTime": "2026-01-01T00:00:00+07:00",
+          "direction": "credit"
+        }
+      ]
+    }
+  ]
+}

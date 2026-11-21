@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "institutionId": "th.example",
+  "country": "TH",
+  "displayName": "Example Ledger",
+  "recipes": [
+    {
+      "templateId": "th.example.savings.v1",
+      "institutionId": "th.example",
+      "institutionName": "Example Ledger",
+      "displayName": "Example savings",
+      "country": "TH",
+      "statementKind": "bank_account",
+      "revision": 1,
+      "schemaVersion": 1,
+      "requiredCapabilities": [
+        "thai-statements-v1"
+      ],
+      "sha256": "6c789710a23685aba6605597d1ea56070d710a702a5d9524d523fe3862b425a5",
+      "path": "templates/savings.v1.json",
+      "changeSummary": "Synthetic savings statement"
+    }
+  ]
+}
